@@ -1,0 +1,444 @@
+:root {
+    --green-950: #123b2b;
+    --green-900: #14532d;
+    --green-800: #17643a;
+    --green-700: #21834b;
+    --green-100: #e6f4e9;
+    --lime-300: #c8ef77;
+    --ink: #1d2b23;
+    --muted: #68776d;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f5f8f5;
+    color: var(--ink);
+    font-family: Inter, "Segoe UI", sans-serif;
+}
+
+.site-main {
+    flex: 1;
+}
+
+.site-navbar,
+.site-footer {
+    background: var(--green-950);
+}
+
+.site-navbar {
+    padding: 0.85rem 0;
+}
+
+.site-navbar .navbar-brand {
+    letter-spacing: -0.03em;
+}
+
+.site-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.76);
+    padding: 0.55rem 0.85rem;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+    color: #fff;
+}
+
+.brand-mark {
+    display: inline-grid;
+    width: 2rem;
+    height: 2rem;
+    place-items: center;
+    border-radius: 0.7rem;
+    background: var(--lime-300);
+    color: var(--green-950);
+    font-size: 1rem;
+}
+
+.hero-panel {
+    overflow: hidden;
+    position: relative;
+    padding: clamp(2rem, 6vw, 4.5rem);
+    border-radius: 1.5rem;
+    background: linear-gradient(125deg, #14532d, #21834b);
+    color: #fff;
+    box-shadow: 0 1.25rem 3rem rgba(18, 59, 43, 0.15);
+}
+
+.hero-panel::after {
+    content: "";
+    position: absolute;
+    width: 19rem;
+    height: 19rem;
+    right: -8rem;
+    bottom: -12rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 50%;
+    box-shadow: 0 0 0 2rem rgba(255, 255, 255, 0.04), 0 0 0 4rem rgba(255, 255, 255, 0.035);
+    pointer-events: none;
+}
+
+.eyebrow {
+    color: var(--lime-300);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+}
+
+.eyebrow-dark {
+    color: var(--green-700);
+}
+
+.text-lime {
+    color: var(--lime-300);
+}
+
+.text-white-75 {
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.hero-card {
+    position: relative;
+    z-index: 1;
+    padding: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.19);
+    border-radius: 1.25rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+}
+
+.hero-icon {
+    margin-bottom: 1.25rem;
+    font-size: 3.5rem;
+}
+
+.btn-lime {
+    border-color: var(--lime-300);
+    background: var(--lime-300);
+    color: var(--green-950);
+    font-weight: 700;
+}
+
+.btn-lime:hover {
+    border-color: #d9f6a1;
+    background: #d9f6a1;
+    color: var(--green-950);
+}
+
+.btn-green {
+    border-color: var(--green-800);
+    background: var(--green-800);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-green:hover,
+.btn-green:focus {
+    border-color: var(--green-950);
+    background: var(--green-950);
+    color: #fff;
+}
+
+.feature-card,
+.content-card,
+.stat-card {
+    border: 1px solid #e5ece6;
+    border-radius: 1rem;
+    background: #fff;
+    box-shadow: 0 0.35rem 1.2rem rgba(25, 60, 38, 0.045);
+}
+
+.feature-card {
+    padding: 1.5rem;
+}
+
+.feature-number {
+    display: inline-grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    place-items: center;
+    border-radius: 0.8rem;
+    background: var(--green-100);
+    color: var(--green-800);
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.page-title {
+    color: var(--green-950);
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    font-weight: 750;
+    letter-spacing: -0.04em;
+}
+
+.stat-card {
+    padding: 1.2rem 1.35rem;
+}
+
+.stat-label {
+    display: block;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.stat-value {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--green-900);
+    font-size: 1.7rem;
+}
+
+.content-card {
+    padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.table {
+    --bs-table-hover-bg: #f4faf5;
+}
+
+.table thead th {
+    border-bottom-color: #e5ece6;
+    color: #68776d;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.category-pill {
+    display: inline-block;
+    padding: 0.35rem 0.7rem;
+    border-radius: 99rem;
+    background: var(--green-100);
+    color: var(--green-800);
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.empty-state {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.empty-icon {
+    margin-bottom: 1rem;
+    font-size: 3rem;
+}
+
+.form-page {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.form-card {
+    padding: clamp(1.25rem, 4vw, 2rem);
+}
+
+.form-label {
+    color: #34463a;
+    font-size: 0.9rem;
+    font-weight: 650;
+}
+
+.form-control {
+    min-height: 2.9rem;
+    border-color: #dce6de;
+}
+
+.form-control:focus {
+    border-color: #78b58b;
+    box-shadow: 0 0 0 0.2rem rgba(33, 131, 75, 0.13);
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid #edf1ed;
+}
+
+.back-link {
+    color: var(--green-800);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: var(--green-950);
+    text-decoration: underline;
+}
+
+.about-panel {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+}
+
+.terms-content {
+    max-width: 850px;
+    line-height: 1.75;
+}
+
+
+.description-cell {
+    min-width: 12rem;
+    max-width: 20rem;
+}
+
+#produkTable_wrapper .dataTables_length select,
+#produkTable_wrapper .dataTables_filter input {
+    padding: 0.35rem 0.65rem;
+    border: 1px solid #dce6de;
+    border-radius: 0.5rem;
+}
+
+#produkTable_wrapper .dataTables_filter input:focus {
+    outline: 2px solid rgba(33, 131, 75, 0.18);
+    border-color: #78b58b;
+}
+
+.modal-content {
+    box-shadow: 0 1.25rem 3rem rgba(18, 59, 43, 0.18);
+}
+
+.toast-success {
+    background-color: var(--green-800);
+}
+
+.catalog-heading {
+    padding: 1rem 0 1.25rem;
+}
+
+.product-card {
+    overflow: hidden;
+    border: 1px solid #e5ece6;
+    border-radius: 1rem;
+    background: #fff;
+    box-shadow: 0 0.35rem 1.2rem rgba(25, 60, 38, 0.06);
+    transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.8rem 1.8rem rgba(25, 60, 38, 0.11);
+}
+
+.product-card-art {
+    display: grid;
+    min-height: 150px;
+    max-height: 220px;
+    place-items: center;
+    background: linear-gradient(135deg, #e6f4e9, #f3f9e9);
+}
+
+.product-card-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-image-preview-wrap {
+    padding: 0.75rem;
+    border: 1px solid #e5ece6;
+    border-radius: 0.75rem;
+    background: #f8fbf8;
+}
+
+.product-image-preview {
+    display: block;
+    width: 100%;
+    max-height: 220px;
+    border-radius: 0.5rem;
+    object-fit: contain;
+}
+
+.product-thumbnail {
+    width: 3rem;
+    height: 3rem;
+    border: 1px solid #e5ece6;
+    border-radius: 0.55rem;
+    background: #f3f9f4;
+    object-fit: cover;
+}
+
+.product-card-mark {
+    display: grid;
+    width: 4.5rem;
+    height: 4.5rem;
+    place-items: center;
+    border: 1px solid rgba(33, 131, 75, 0.15);
+    border-radius: 1.4rem;
+    background: rgba(255, 255, 255, 0.75);
+    color: var(--green-800);
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.product-card-body {
+    padding: 1.25rem;
+}
+
+.product-price {
+    color: var(--green-800);
+    font-size: 1.2rem;
+    font-weight: 750;
+}
+
+.product-card-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-top: 1rem;
+    border-top: 1px solid #edf1ed;
+}
+
+.stock-available,
+.stock-empty {
+    color: var(--green-800);
+    font-size: 0.82rem;
+    font-weight: 650;
+}
+
+.stock-empty {
+    color: #a33d3d;
+}
+
+.btn-whatsapp {
+    border-color: #16854b;
+    background: #16854b;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 650;
+}
+
+.btn-whatsapp:hover,
+.btn-whatsapp:focus {
+    border-color: #11683a;
+    background: #11683a;
+    color: #fff;
+}
+
+@media (max-width: 575.98px) {
+    .site-main .container {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+    }
+
+    .form-actions .btn {
+        flex: 1;
+    }
+}
